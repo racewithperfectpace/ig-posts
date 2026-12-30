@@ -226,20 +226,12 @@
   "date": "2026-12-31",
   "day": "Thu 31 Dec",
   "time_sgt": "5:00pm",
-  "title": "The mental benefits of running",
-  "folder": "2026-12-31-mental-benefits",
-  "slides": 8,
-  "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/06.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/07.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/08.jpg"
-  ],
-  "fallback_caption": "Running is good for your head too. 🧠\n\nBetter mood, less stress, sharper focus, better sleep. Some of the biggest benefits of running never show up on your watch.\n\nSwipe for 6 mental benefits that keep us coming back.\n\nAs the year ends: what has running done for your head this year? Tell me below 👇\n\nHappy New Year’s Eve, runners 🎆\n\n#mentalhealthmatters #runningformentalhealth #runninglife #singaporerunners #perfectpacerun"
+  "title": "The finish line feeling (Reel)",
+  "folder": "2026-12-31-finish-line",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-finish-line/reel.mp4",
+  "posting": "Monica posts manually with trending audio",
+  "fallback_caption": "If you know, you know. 🏁\n\nThat moment the finish line comes into view and every early alarm suddenly makes sense.\n\nWhat was your favourite finish line this year? Tell me below 👇\n\nHere’s to more finish lines in 2027 🎆 Your Fastest 10K starts Mon 11 Jan. Link in bio.\n\n#finishline #racedaymemories #runninglife #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-01",
@@ -292,20 +284,19 @@
   "date": "2027-01-05",
   "day": "Tue 5 Jan",
   "time_sgt": "12:30pm",
-  "title": "Training blocks and deload weeks",
-  "folder": "2027-01-05-training-blocks",
-  "slides": 8,
+  "title": "Negative splits",
+  "folder": "2027-01-05-negative-splits",
+  "slides": 7,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/06.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/07.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/08.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-negative-splits/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-negative-splits/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-negative-splits/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-negative-splits/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-negative-splits/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-negative-splits/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-negative-splits/07.jpg"
   ],
-  "fallback_caption": "The week you do less might be the week you get fitter 😮‍💨\n\nYour body doesn’t get stronger during the hard sessions. It gets stronger when it recovers from them. That’s why good training plans are built in blocks, with lighter deload weeks every few weeks.\n\nSwipe for how training blocks work, what a deload week actually looks like, and the signs you need one now.\n\nWhen was your last deload week? Be honest 👇\n\nSave this for your next training block, and follow @racewithperfectpace for more running tips.\n\n#trainingblock #deloadweek #recovery #runningcoach #singaporerunners #perfectpacerun"
+  "fallback_caption": "Start controlled. Finish strong. ⏱️\n\nA negative split means running the second half of your race faster than the first. It’s how most of the best races are run, and it feels a lot better than hanging on for the last 3 km.\n\nSwipe for what it looks like on a 55:00 10K, the mistake most runners make, and how to practise it.\n\nHave you ever run a negative split? Tell me below 👇\n\nRacing a 10K this year? Your Fastest 10K starts Mon 11 Jan. Link in bio.\n\n#negativesplits #10ktraining #racestrategy #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-06",
@@ -323,30 +314,39 @@
   "date": "2027-01-07",
   "day": "Thu 7 Jan",
   "time_sgt": "6:30am",
-  "title": "The talk test",
-  "folder": "2027-01-07-talk-test",
-  "slides": 1,
+  "title": "The pre-run warm-up",
+  "folder": "2027-01-07-warm-up",
+  "slides": 9,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-talk-test/01.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/08.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-warm-up/09.jpg"
   ],
-  "fallback_caption": "No watch? No problem. 🗣️\n\nHow much you can say while running tells you exactly how hard you’re working. Full sentences is easy. A few words is threshold. Nothing at all is all out.\n\nTry it on your next run and tell me which zone you were in 👇\n\nSave this for your next run, and follow @racewithperfectpace for more running tips.\n\n#talktest #easyrun #runningtips #singaporerunners #perfectpacerun"
+  "fallback_caption": "5 minutes before you run can change how the whole run feels 🔥\n\nSkip the long static stretches before you go. Moving through some dynamic mobility wakes your legs up without taking the spring out of them.\n\nSwipe for 6 moves, then save the checklist for your next run.\n\nDo you warm up, or just go? Be honest 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#warmup #mobility #runningtips #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-08",
   "day": "Fri 8 Jan",
-  "time_sgt": "8:00pm",
-  "title": "Should I eat before my morning run?",
-  "folder": "2027-01-08-eat-before",
-  "slides": 6,
+  "time_sgt": "12:30pm",
+  "title": "Shoe rotation",
+  "folder": "2027-01-08-shoe-rotation",
+  "slides": 7,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/06.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-shoe-rotation/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-shoe-rotation/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-shoe-rotation/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-shoe-rotation/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-shoe-rotation/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-shoe-rotation/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-shoe-rotation/07.jpg"
   ],
-  "fallback_caption": "Setting your alarm for tomorrow’s run? Here’s what to eat first 🍌\n\nShould you eat before a morning run? It depends on the run. Easy and short: optional. Long or hard: yes.\n\nSwipe for when to eat, easy pre-run snacks, and a few bonus tips.\n\nWhat’s your go-to pre-run snack? Tell me below 👇\n\nSave this for your next early run, and follow @racewithperfectpace for more running tips.\n\n#prerunfuel #runningnutrition #morningrun #singaporerunners #perfectpacerun"
+  "fallback_caption": "One pair of running shoes might not be enough 👟👟\n\nIn a study of 264 runners, those who rotated between pairs had 39% fewer injuries than runners who did almost all their miles in one shoe.\n\nWhy? Every shoe loads your body slightly differently. Mixing them up means the same tissues aren’t taking the same hit every run.\n\nAnd if you’ve got super shoes, a 2026 study suggests mixing them with regular trainers instead of running in them every day.\n\nYou don’t need a wall of shoes. Two different models is plenty.\n\nHow many pairs are you running in right now? 👇\n\nWant a training plan built around you? Link in bio.\n\n#runningshoes #shoerotation #runningtips #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-09",
@@ -358,7 +358,7 @@
   "image_urls": [
    "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-09-track-saturdays/01.jpg"
   ],
-  "fallback_caption": "Saturday mornings are for the track 🏃‍♀️\n\nOur weekly coached group sessions start next Saturday, 16 Jan, at Queenstown Stadium, 6:30am. Built into the 8-week Your Fastest 10K program.\n\nThe program starts Monday. Last chance to join: link in bio.\n\nWho’s joining us? 👇\n\n#tracksession #groupruns #fastest10k #singaporerunners #perfectpacerun"
+  "fallback_caption": "Saturday mornings are for the track 🏃‍♀️\n\nOur optional coached track sessions start next Saturday, 16 Jan, at Queenstown Stadium, 6:30am. They’re part of the 8-week Your Fastest 10K program, which you can also follow from anywhere.\n\nThe program starts Monday. Last chance to join: link in bio.\n\nWho’s joining us? 👇\n\n#tracksession #groupruns #fastest10k #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-11",
@@ -384,39 +384,30 @@
   "date": "2027-01-12",
   "day": "Tue 12 Jan",
   "time_sgt": "12:30pm",
-  "title": "Types of intervals",
-  "folder": "2027-01-12-intervals",
-  "slides": 9,
+  "title": "The talk test",
+  "folder": "2027-01-07-talk-test",
+  "slides": 1,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/06.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/07.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/08.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/09.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-07-talk-test/01.jpg"
   ],
-  "fallback_caption": "Not all intervals are the same. ⏱️\n\nShort and fast, long and steady, up a hill or on the track: each type of interval trains something different, from speed to VO2 max to threshold.\n\nSwipe for the 4 types I use most, with a sample session for each.\n\nWhich one is your favourite (or least favourite)? Tell me below 👇\n\nSave this for your next track session, and follow @racewithperfectpace for more running tips.\n\n#intervaltraining #speedwork #trackworkout #runningcoach #singaporerunners #perfectpacerun"
+  "fallback_caption": "No watch? No problem. 🗣️\n\nHow much you can say while running tells you exactly how hard you’re working. Full sentences is easy. A few words is threshold. Nothing at all is all out.\n\nTry it on your next run and tell me which zone you were in 👇\n\nSave this for your next run, and follow @racewithperfectpace for more running tips.\n\n#talktest #easyrun #runningtips #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-13",
   "day": "Wed 13 Jan",
   "time_sgt": "7:00pm",
-  "title": "How much to drink on a long run",
-  "folder": "2027-01-13-hydration",
-  "slides": 7,
+  "title": "Should I eat before my morning run?",
+  "folder": "2027-01-08-eat-before",
+  "slides": 6,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/06.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/07.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-08-eat-before/06.jpg"
   ],
-  "fallback_caption": "How much should you drink on a long run? Probably not “as much as possible” 💧\n\nToo little and your run suffers, especially in Singapore’s heat. Too much can actually be dangerous. The sweet spot is somewhere in between, and it’s different for everyone.\n\nSwipe for a simple starting point, how to find your own sweat rate, and why salt matters too.\n\nDo you know your sweat rate? Tell me below 👇\n\nSave this for your next long run, and follow @racewithperfectpace for more running tips.\n\n#runninghydration #longrun #marathontraining #runningcoach #singaporerunners #perfectpacerun"
+  "fallback_caption": "Setting your alarm for tomorrow’s run? Here’s what to eat first 🍌\n\nShould you eat before a morning run? It depends on the run. Easy and short: optional. Long or hard: yes.\n\nSwipe for when to eat, easy pre-run snacks, and a few bonus tips.\n\nWhat’s your go-to pre-run snack? Tell me below 👇\n\nSave this for your next early run, and follow @racewithperfectpace for more running tips.\n\n#prerunfuel #runningnutrition #morningrun #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-14",
@@ -443,19 +434,20 @@
   "date": "2027-01-15",
   "day": "Fri 15 Jan",
   "time_sgt": "12:30pm",
-  "title": "5K to marathon: how training changes",
-  "folder": "2027-01-15-distances",
-  "slides": 7,
+  "title": "Mitochondria",
+  "folder": "2027-01-15-mitochondria",
+  "slides": 8,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/06.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/07.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-mitochondria/08.jpg"
   ],
-  "fallback_caption": "5K, 10K, half or full: same sport, very different training. 🏃‍♀️\n\nThe longer the race, the longer the training block, the longer your long run, and the more your key sessions shift from speed to endurance.\n\nSwipe for how training changes at each distance.\n\nWhich distance is your favourite? Tell me below 👇\n\nSave this for when you pick your next race, and follow @racewithperfectpace for more running tips.\n\n#racetraining #halfmarathon #marathontraining #singaporerunners #perfectpacerun"
+  "fallback_caption": "Meet the tiny engines that power every run ⚡\n\nMitochondria turn carbs, fat and oxygen into the energy your muscles use. More of them means you can hold a faster pace, burn more fat and recover quicker.\n\nSwipe for what the research says about building more, and the three habits that do it.\n\nEasy miles, hard sessions or consistency: which one do you need more of? 👇\n\nFollow @racewithperfectpace for more run science 🧪\n\n#runscience #mitochondria #endurancetraining #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-16",
@@ -479,22 +471,137 @@
   "date": "2027-01-18",
   "day": "Mon 18 Jan",
   "time_sgt": "6:30am",
-  "title": "Treadmill or outside?",
-  "folder": "2027-01-18-treadmill",
-  "slides": 6,
+  "title": "The mental benefits of running",
+  "folder": "2026-12-31-mental-benefits",
+  "slides": 8,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/06.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2026-12-31-mental-benefits/08.jpg"
   ],
-  "fallback_caption": "Treadmill or outside? The answer: both. 🏃‍♀️\n\nThe treadmill isn’t cheating, and outside isn’t always better. Each has its place, especially when Singapore’s heat or rain gets in the way.\n\nSwipe for when to use each one, and how to make treadmill runs count.\n\nTeam treadmill or team outside? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#treadmillrun #runningtips #indoorrunning #singaporerunners #perfectpacerun"
+  "fallback_caption": "Running is good for your head too. 🧠\n\nBetter mood, less stress, sharper focus, better sleep. Some of the biggest benefits of running never show up on your watch.\n\nSwipe for 6 mental benefits that keep us coming back.\n\nWhat has running done for your head? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#mentalhealthmatters #runningformentalhealth #runninglife #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-19",
   "day": "Tue 19 Jan",
+  "time_sgt": "12:30pm",
+  "title": "Training blocks and deload weeks",
+  "folder": "2027-01-05-training-blocks",
+  "slides": 8,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-05-training-blocks/08.jpg"
+  ],
+  "fallback_caption": "The week you do less might be the week you get fitter 😮‍💨\n\nYour body doesn’t get stronger during the hard sessions. It gets stronger when it recovers from them. That’s why good training plans are built in blocks, with lighter deload weeks every few weeks.\n\nSwipe for how training blocks work, what a deload week actually looks like, and the signs you need one now.\n\nWhen was your last deload week? Be honest 👇\n\nSave this for your next training block, and follow @racewithperfectpace for more running tips.\n\n#trainingblock #deloadweek #recovery #runningcoach #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-01-20",
+  "day": "Wed 20 Jan",
+  "time_sgt": "7:00pm",
+  "title": "How much to drink on a long run",
+  "folder": "2027-01-13-hydration",
+  "slides": 7,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-13-hydration/07.jpg"
+  ],
+  "fallback_caption": "How much should you drink on a long run? Probably not “as much as possible” 💧\n\nToo little and your run suffers, especially in Singapore’s heat. Too much can actually be dangerous. The sweet spot is somewhere in between, and it’s different for everyone.\n\nSwipe for a simple starting point, how to find your own sweat rate, and why salt matters too.\n\nDo you know your sweat rate? Tell me below 👇\n\nSave this for your next long run, and follow @racewithperfectpace for more running tips.\n\n#runninghydration #longrun #marathontraining #runningcoach #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-01-21",
+  "day": "Thu 21 Jan",
+  "time_sgt": "6:30am",
+  "title": "How many rest days do I need?",
+  "folder": "2027-01-21-rest-days",
+  "slides": 7,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-21-rest-days/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-21-rest-days/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-21-rest-days/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-21-rest-days/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-21-rest-days/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-21-rest-days/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-21-rest-days/07.jpg"
+  ],
+  "fallback_caption": "Rest days aren’t lazy. They’re when you get fitter. 😴\n\nThe honest answer to “how many do I need?” is: it depends on your training, your sleep and your stress. But there are some good starting points.\n\nSwipe for how many to take, what actually counts as rest, and where to put them in your week.\n\nHow many rest days do you take a week? 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#restday #recovery #runningtips #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-01-22",
+  "day": "Fri 22 Jan",
+  "time_sgt": "12:30pm",
+  "title": "Running in Southeast Asia",
+  "folder": "2027-01-22-southeast-asia",
+  "slides": 8,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-22-southeast-asia/08.jpg"
+  ],
+  "fallback_caption": "If running here feels harder, it’s not just you 🥵\n\nHeat and humidity stop your sweat from cooling you down, so your heart rate climbs and your pace drops. That’s normal, not unfit.\n\nThe good news: your body adapts, and heat fitness might even travel with you to cooler races.\n\nSwipe for why it feels harder, what it costs, and how to train smart in the heat.\n\nWhere’s your next race? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#runningintheheat #humidity #runningtips #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-01-23",
+  "day": "Sat 23 Jan",
+  "time_sgt": "8:00am",
+  "title": "Types of intervals",
+  "folder": "2027-01-12-intervals",
+  "slides": 9,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/08.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-12-intervals/09.jpg"
+  ],
+  "fallback_caption": "Not all intervals are the same. ⏱️\n\nShort and fast, long and steady, up a hill or on the track: each type of interval trains something different, from speed to VO2 max to threshold.\n\nSwipe for the 4 types I use most, with a sample session for each.\n\nWhich one is your favourite (or least favourite)? Tell me below 👇\n\nSave this for your next track session, and follow @racewithperfectpace for more running tips.\n\n#intervaltraining #speedwork #trackworkout #runningcoach #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-01-25",
+  "day": "Mon 25 Jan",
+  "time_sgt": "6:30am",
+  "title": "Visualisation",
+  "folder": "2027-01-25-visualisation",
+  "slides": 8,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-visualisation/08.jpg"
+  ],
+  "fallback_caption": "See it before you run it 🧠\n\nVisualisation means rehearsing your run in your head: the start line, your breathing, your legs on the last hill. Research on endurance athletes backs it up.\n\nSwipe for how to do it, how often, and the part most people skip.\n\nTry it before your next long run and tell me how it goes 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#visualisation #runningmindset #mentaltraining #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-01-26",
+  "day": "Tue 26 Jan",
   "time_sgt": "12:30pm",
   "title": "Zone 2",
   "folder": "2027-01-19-zone-2",
@@ -511,26 +618,27 @@
   "fallback_caption": "Zone 2: the easy pace that builds everything. 🐢\n\nIt feels almost too easy. That’s the point. Zone 2 builds your aerobic engine, and it does things for your body that hard running can’t.\n\nSwipe for 5 things Zone 2 does for you.\n\nComment ZONE 2 and I’ll tell you how to find yours 👇\n\nSave this, and follow @racewithperfectpace for more running science.\n\n#zone2 #zone2training #easyrun #runningscience #singaporerunners #perfectpacerun"
  },
  {
-  "date": "2027-01-20",
-  "day": "Wed 20 Jan",
+  "date": "2027-01-27",
+  "day": "Wed 27 Jan",
   "time_sgt": "7:00pm",
-  "title": "Run more hills",
-  "folder": "2027-01-20-hills",
-  "slides": 6,
+  "title": "Strides (carousel)",
+  "folder": "2027-01-27-strides-carousel",
+  "slides": 7,
   "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/06.jpg"
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-strides-carousel/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-strides-carousel/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-strides-carousel/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-strides-carousel/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-strides-carousel/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-strides-carousel/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-strides-carousel/07.jpg"
   ],
-  "fallback_caption": "Run more hills. Your legs will thank you later. ⛰️\n\nHills build strength, power and speed without the pounding of flat-out speedwork. Hills are speedwork in disguise.\n\nSwipe for why hills make you stronger and how to start.\n\nWhat’s your go-to hill in Singapore? Tell me below 👇\n\nSave this for your next hill session, and follow @racewithperfectpace for more running tips.\n\n#hilltraining #hillrepeats #runningtips #singaporerunners #perfectpacerun"
+  "fallback_caption": "The easiest way to get faster? Strides. ⚡\n\n20 seconds of fast, relaxed running at about 90% effort, a few times after an easy run. Big payoff, almost no fatigue.\n\nSwipe for the recipe, the form cues and the mistakes to avoid. Save it for your next easy run.\n\nHave you tried strides yet? Tell me how they felt 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#strides #getfaster #runningtips #singaporerunners #perfectpacerun"
  },
  {
-  "date": "2027-01-21",
-  "day": "Thu 21 Jan",
-  "time_sgt": "12:30pm",
+  "date": "2027-01-28",
+  "day": "Thu 28 Jan",
+  "time_sgt": "6:30am",
   "title": "How your cycle affects your running",
   "folder": "2027-01-21-cycle",
   "slides": 7,
@@ -546,9 +654,119 @@
   "fallback_caption": "Ever had a run feel impossible for no reason? It might not be you. It might be your cycle. 🔄\n\nYour hormones change across the month, and they can affect your energy, recovery, heat tolerance and how hard a run feels.\n\nSwipe for what the science says and how to work with your cycle, not against it.\n\nHave you noticed a pattern? Tell me below 👇\n\nSave this and share it with a running friend, and follow @racewithperfectpace for more.\n\n#womenwhorun #menstrualcycle #femaleathlete #runningscience #singaporerunners #perfectpacerun"
  },
  {
-  "date": "2027-01-22",
-  "day": "Fri 22 Jan",
+  "date": "2027-01-29",
+  "day": "Fri 29 Jan",
+  "time_sgt": "12:30pm",
+  "title": "Foam rolling",
+  "folder": "2027-01-29-foam-rolling",
+  "slides": 8,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-29-foam-rolling/08.jpg"
+  ],
+  "fallback_caption": "Five minutes. Happier legs. 🦵\n\nFoam rolling won’t break up scar tissue and it doesn’t need to hurt, but it can help you feel looser and ease soreness.\n\nSwipe for the rules and 4 moves for runners: calves, quads, hamstrings and glutes.\n\nWhich muscle needs it most? 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#foamrolling #recovery #runningtips #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-01-30",
+  "day": "Sat 30 Jan",
+  "time_sgt": "8:00am",
+  "title": "Books for runners",
+  "folder": "2027-01-30-books",
+  "slides": 9,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/08.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-30-books/09.jpg"
+  ],
+  "fallback_caption": "7 books every runner should read 📚\n\nSome will change how you train. Some will change how you think about running. A couple will just make you want to lace up.\n\nSwipe for the list, and who each one is for.\n\nWhat’s on your list? Tell me below 👇\n\nSave this for your next holiday, and follow @racewithperfectpace for more.\n\n#runningbooks #readinglist #runnersofinstagram #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-01",
+  "day": "Mon 1 Feb",
+  "time_sgt": "6:30am",
+  "title": "Running feels boring? Side quests",
+  "folder": "2027-02-01-side-quests",
+  "slides": 8,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-02-01-side-quests/08.jpg"
+  ],
+  "fallback_caption": "Running feels boring? Try a side quest 🗺️\n\nSame route, same pace, same playlist. Bored is normal, and it doesn’t mean you’ve fallen out of love with running. You just need a new reason to go.\n\nSwipe for 5 side quests to make your next run fun again.\n\nWhich one will you try? 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#runningmotivation #funrun #runningtips #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-02",
+  "day": "Tue 2 Feb",
+  "time_sgt": "12:30pm",
+  "title": "5K to marathon: how training changes",
+  "folder": "2027-01-15-distances",
+  "slides": 7,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-15-distances/07.jpg"
+  ],
+  "fallback_caption": "5K, 10K, half or full: same sport, very different training. 🏃‍♀️\n\nThe longer the race, the longer the training block, the longer your long run, and the more your key sessions shift from speed to endurance.\n\nSwipe for how training changes at each distance.\n\nWhich distance is your favourite? Tell me below 👇\n\nSave this for when you pick your next race, and follow @racewithperfectpace for more running tips.\n\n#racetraining #halfmarathon #marathontraining #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-03",
+  "day": "Wed 3 Feb",
   "time_sgt": "7:00pm",
+  "title": "Run more hills",
+  "folder": "2027-01-20-hills",
+  "slides": 6,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-20-hills/06.jpg"
+  ],
+  "fallback_caption": "Run more hills. Your legs will thank you later. ⛰️\n\nHills build strength, power and speed without the pounding of flat-out speedwork. Hills are speedwork in disguise.\n\nSwipe for why hills make you stronger and how to start.\n\nWhat’s your go-to hill in Singapore? Tell me below 👇\n\nSave this for your next hill session, and follow @racewithperfectpace for more running tips.\n\n#hilltraining #hillrepeats #runningtips #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-04",
+  "day": "Thu 4 Feb",
+  "time_sgt": "6:30am",
+  "title": "Treadmill or outside?",
+  "folder": "2027-01-18-treadmill",
+  "slides": 6,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-18-treadmill/06.jpg"
+  ],
+  "fallback_caption": "Treadmill or outside? The answer: both. 🏃‍♀️\n\nThe treadmill isn’t cheating, and outside isn’t always better. Each has its place, especially when Singapore’s heat or rain gets in the way.\n\nSwipe for when to use each one, and how to make treadmill runs count.\n\nTeam treadmill or team outside? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#treadmillrun #runningtips #indoorrunning #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-05",
+  "day": "Fri 5 Feb",
+  "time_sgt": "12:30pm",
   "title": "Sauna and ice baths",
   "folder": "2027-01-22-sauna-ice-bath",
   "slides": 6,
@@ -563,8 +781,8 @@
   "fallback_caption": "Saunas and ice baths: do they actually help your running? 🔥🧊\n\nThey’re everywhere right now. Some of the hype is real, and some isn’t. Here’s the honest answer.\n\nSwipe for what the research says about each, and when (not) to use them.\n\nTeam sauna or team ice bath? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running science.\n\n#sauna #icebath #runningrecovery #runningscience #singaporerunners #perfectpacerun"
  },
  {
-  "date": "2027-01-23",
-  "day": "Sat 23 Jan",
+  "date": "2027-02-06",
+  "day": "Sat 6 Feb",
   "time_sgt": "8:00am",
   "title": "What is lactate threshold?",
   "folder": "2027-01-23-lactate-threshold",
@@ -582,28 +800,9 @@
   "fallback_caption": "You’ve heard coaches say “threshold”. Here’s what it actually means 📈\n\nYour lactate threshold is the point where your effort tips from “I can hold this” to “the clock is ticking”. The higher it is, the faster you can run before that happens, whether you’re racing a 5K or a marathon.\n\nAnd no, lactate isn’t the reason you’re sore the next day 🙅‍♀️\n\nSwipe for what threshold feels like, how to find yours, and 3 workouts to raise it.\n\nHave you ever tested your threshold? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running science.\n\n#lactatethreshold #runningscience #thresholdrun #runningcoach #singaporerunners #perfectpacerun"
  },
  {
-  "date": "2027-01-25",
-  "day": "Mon 25 Jan",
+  "date": "2027-02-08",
+  "day": "Mon 8 Feb",
   "time_sgt": "6:30am",
-  "title": "Road, track or trail?",
-  "folder": "2027-01-25-surfaces",
-  "slides": 8,
-  "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/06.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/07.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/08.jpg"
-  ],
-  "fallback_caption": "Road, track or trail? Where you run matters more than you think. 🛣️\n\nEach surface changes how your legs work, how fast you go and how you recover. Mixing them up is one of the easiest ways to run better and stay injury-free.\n\nSwipe for a runner’s guide to surfaces in Singapore.\n\nWhat’s your favourite place to run? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#trailrunning #roadrunning #runningtips #singaporerunners #perfectpacerun"
- },
- {
-  "date": "2027-01-26",
-  "day": "Tue 26 Jan",
-  "time_sgt": "12:30pm",
   "title": "Runner psychology research",
   "folder": "2027-01-26-psychology",
   "slides": 8,
@@ -620,9 +819,46 @@
   "fallback_caption": "Your legs aren’t the only thing doing the work 🧠\n\nResearchers have been studying the mental side of endurance for years. Some of what they found is surprisingly simple: what you say to yourself, whether you smile, even saying “you” instead of “I”.\n\nSwipe for 5 studies and how to use each one on your next run. Full sources are on slide 7.\n\nWhich one are you trying first? 👇\n\nSave this for your next tough run, and follow @racewithperfectpace for more running science.\n\n#runningpsychology #mentalstrength #runningscience #runningcoach #singaporerunners #perfectpacerun"
  },
  {
-  "date": "2027-01-27",
-  "day": "Wed 27 Jan",
+  "date": "2027-02-09",
+  "day": "Tue 9 Feb",
+  "time_sgt": "12:30pm",
+  "title": "Road, track or trail?",
+  "folder": "2027-01-25-surfaces",
+  "slides": 8,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/07.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-25-surfaces/08.jpg"
+  ],
+  "fallback_caption": "Road, track or trail? Where you run matters more than you think. 🛣️\n\nEach surface changes how your legs work, how fast you go and how you recover. Mixing them up is one of the easiest ways to run better and stay injury-free.\n\nSwipe for a runner’s guide to surfaces in Singapore.\n\nWhat’s your favourite place to run? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#trailrunning #roadrunning #runningtips #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-10",
+  "day": "Wed 10 Feb",
   "time_sgt": "7:00pm",
+  "title": "What do you actually need to run?",
+  "folder": "2027-01-28-gear",
+  "slides": 7,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/06.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/07.jpg"
+  ],
+  "fallback_caption": "What do you actually need to start running? Less than you think. 👟\n\nNew to running? You don’t need a fancy watch or expensive kit. Here’s what actually matters, and what can wait.\n\nSwipe for my no-nonsense gear list for running in Singapore.\n\nWhat’s the one piece of gear you’d never run without? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#runninggear #newrunner #runningtips #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-11",
+  "day": "Thu 11 Feb",
+  "time_sgt": "6:30am",
   "title": "Why your running needs variety",
   "folder": "2027-01-27-variety",
   "slides": 9,
@@ -638,23 +874,5 @@
    "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-variety/09.jpg"
   ],
   "fallback_caption": "Is your running stuck on repeat? 🔁\n\nSame route, same pace, same distance, every time. It feels safe, but it’s often why progress stalls (and why running starts to feel boring).\n\nSwipe for why variety matters and easy ways to mix it up.\n\nWhat’s one thing you’ll change this week? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#runningvariety #runningtips #trainingplan #runningcoach #singaporerunners #perfectpacerun"
- },
- {
-  "date": "2027-01-28",
-  "day": "Thu 28 Jan",
-  "time_sgt": "6:30am",
-  "title": "What do you actually need to run?",
-  "folder": "2027-01-28-gear",
-  "slides": 7,
-  "image_urls": [
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/01.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/02.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/03.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/04.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/05.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/06.jpg",
-   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-28-gear/07.jpg"
-  ],
-  "fallback_caption": "What do you actually need to start running? Less than you think. 👟\n\nNew year, new runners! You don’t need a fancy watch or expensive kit. Here’s what actually matters, and what can wait.\n\nSwipe for my no-nonsense gear list for running in Singapore.\n\nWhat’s the one piece of gear you’d never run without? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#runninggear #newrunner #runningtips #singaporerunners #perfectpacerun"
  }
 ]
