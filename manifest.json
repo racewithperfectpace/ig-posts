@@ -254,12 +254,18 @@
   "date": "2027-01-02",
   "day": "Sat 2 Jan",
   "time_sgt": "8:00am",
-  "title": "Strides (Reel)",
-  "folder": "2027-01-02-strides",
-  "type": "reel",
-  "video_url": "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-strides/reel.mp4",
-  "posting": "Monica posts manually with trending audio",
-  "fallback_caption": "The easiest way to get faster? Strides. ⚡\n\n20 seconds of fast, relaxed running at about 90% effort: build for 5, hold for 10, float for 5. Do 4–6 after an easy run, 2–3 times a week.\n\nThey sharpen your form and make your easy pace feel smoother, for almost no fatigue.\n\nTry 4 after your next easy run and tell me how they felt 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#strides #runningtips #getfaster #singaporerunners #perfectpacerun"
+  "title": "Run together",
+  "folder": "2027-01-02-run-together",
+  "slides": 6,
+  "image_urls": [
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-run-together/01.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-run-together/02.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-run-together/03.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-run-together/04.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-run-together/05.jpg",
+   "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-run-together/06.jpg"
+  ],
+  "fallback_caption": "Run together, run better 🧡\n\nRunning with a crew makes it more fun, makes hard efforts feel a bit easier, and makes you far more likely to show up.\n\nSwipe for why it works, and the one rule to keep group runs from turning into races.\n\nTag who you run with 👇\n\nWant to train with us? Link in bio.\n\n#runcrew #grouprun #runningcommunity #singaporerunners #perfectpacerun"
  },
  {
   "date": "2027-01-04",
@@ -874,5 +880,16 @@
    "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-27-variety/09.jpg"
   ],
   "fallback_caption": "Is your running stuck on repeat? 🔁\n\nSame route, same pace, same distance, every time. It feels safe, but it’s often why progress stalls (and why running starts to feel boring).\n\nSwipe for why variety matters and easy ways to mix it up.\n\nWhat’s one thing you’ll change this week? Tell me below 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#runningvariety #runningtips #trainingplan #runningcoach #singaporerunners #perfectpacerun"
+ },
+ {
+  "date": "2027-02-12",
+  "day": "Fri 12 Feb",
+  "time_sgt": "12:30pm",
+  "title": "Strides (Reel)",
+  "folder": "2027-01-02-strides",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/racewithperfectpace/ig-posts/main/2027-01-02-strides/reel.mp4",
+  "posting": "Monica posts manually with trending audio",
+  "fallback_caption": "The easiest way to get faster? Strides. ⚡\n\n20 seconds of fast, relaxed running at about 90% effort: build for 5, hold for 10, float for 5. Do 4–6 after an easy run, 2–3 times a week.\n\nThey sharpen your form and make your easy pace feel smoother, for almost no fatigue.\n\nTry 4 after your next easy run and tell me how they felt 👇\n\nSave this, and follow @racewithperfectpace for more running tips.\n\n#strides #runningtips #getfaster #singaporerunners #perfectpacerun"
  }
 ]
